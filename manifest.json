@@ -1,8 +1,8 @@
 {
   "id": "calendar-kit",
   "name": "Calendar Kit",
-  "version": "0.4.0",
-  "minAppVersion": "1.5.0",
+  "version": "0.4.1",
+  "minAppVersion": "1.7.2",
   "description": "A calendar and periodic notes plugin with regional calendars: lunar dates, Chinese holidays, and US federal holidays.",
   "author": "yujin",
   "authorUrl": "https://github.com/star-ll",

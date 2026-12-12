@@ -47,7 +47,9 @@ export class ImportModal extends Modal {
       new Setting(contentEl)
         .setName(m.sourceSet)
         .addDropdown((dropdown) => {
-          this.plan?.sets.forEach((label, index) => dropdown.addOption(String(index), label));
+          this.plan?.sets.forEach((label, index) => {
+            dropdown.addOption(String(index), label);
+          });
           dropdown.setValue(String(this.index)).onChange((value) => {
             this.index = Number(value);
             this.plan = this.data ? planImport(this.data, this.index) : null;

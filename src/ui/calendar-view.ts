@@ -31,7 +31,7 @@ export class CalendarView extends ItemView {
   }
 
   getDisplayText(): string {
-    return "Calendar Kit";
+    return this.plugin.manifest.name;
   }
 
   getIcon(): string {
@@ -147,7 +147,6 @@ export class CalendarView extends ItemView {
     locale: ReturnType<CalendarKitPlugin["locale"]>,
     messages: ReturnType<CalendarKitPlugin["messages"]>
   ): void {
-    const year = first.getFullYear();
     const month = first.getMonth();
     const gridStart = startOfWeek(first, weekStart);
     const showWeekNumbers = settings.showWeekNumber;
@@ -265,13 +264,13 @@ export class CalendarView extends ItemView {
   }
 
   private applyScale(container: HTMLElement, autoScale: boolean): void {
-    container.style.setProperty("zoom", "");
+    container.setCssProps({ zoom: "" });
     if (!autoScale) return;
 
-    requestAnimationFrame(() => {
+    window.requestAnimationFrame(() => {
       if (!container.isConnected) return;
       const width = container.clientWidth;
-      if (width > 0) container.style.setProperty("zoom", String(Math.min(1, width / 340)));
+      if (width > 0) container.setCssProps({ zoom: String(Math.min(1, width / 340)) });
     });
   }
 

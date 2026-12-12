@@ -27,6 +27,10 @@ export class CalendarKitSettingTab extends PluginSettingTab {
   }
 
   display(): void {
+    this.renderSettings();
+  }
+
+  private renderSettings(): void {
     const { containerEl } = this;
     containerEl.empty();
 
@@ -36,9 +40,7 @@ export class CalendarKitSettingTab extends PluginSettingTab {
     const s = messages.settings;
     const activeSet = getActiveSet(settings);
 
-    containerEl.createEl("h2", { text: "Calendar Kit" });
-
-    containerEl.createEl("h3", { text: s.setsHeading });
+    new Setting(containerEl).setName(s.setsHeading).setHeading();
 
     new Setting(containerEl)
       .setName(s.setName)
@@ -46,7 +48,7 @@ export class CalendarKitSettingTab extends PluginSettingTab {
         for (const set of settings.sets) dropdown.addOption(set.id, set.name);
         dropdown.setValue(activeSet.id).onChange((value) => {
           this.plugin.switchCalendarSet(value);
-          this.display();
+          this.renderSettings();
         });
       });
 
@@ -57,7 +59,7 @@ export class CalendarKitSettingTab extends PluginSettingTab {
           settings.sets = [...settings.sets, set];
           settings.activeSet = set.id;
           void this.plugin.saveSettings();
-          this.display();
+          this.renderSettings();
         })
       )
       .addButton((button) =>
@@ -68,7 +70,7 @@ export class CalendarKitSettingTab extends PluginSettingTab {
           settings.sets = [...settings.sets, copy];
           settings.activeSet = copy.id;
           void this.plugin.saveSettings();
-          this.display();
+          this.renderSettings();
         })
       )
       .addButton((button) =>
@@ -82,7 +84,7 @@ export class CalendarKitSettingTab extends PluginSettingTab {
               if (!target) return;
               target.name = name;
               void this.plugin.saveSettings();
-              this.display();
+              this.renderSettings();
             },
             s.create,
             s.cancel
@@ -100,7 +102,7 @@ export class CalendarKitSettingTab extends PluginSettingTab {
               settings.sets = settings.sets.filter((set) => set.id !== activeSet.id);
               settings.activeSet = settings.sets[0].id;
               void this.plugin.saveSettings();
-              this.display();
+              this.renderSettings();
             },
             s.deleteSet,
             s.cancel
@@ -116,7 +118,7 @@ export class CalendarKitSettingTab extends PluginSettingTab {
         dropdown.setValue(settings.locale).onChange(async (value) => {
           settings.locale = value;
           await this.plugin.saveSettings();
-          this.display();
+          this.renderSettings();
         });
       });
 
@@ -152,7 +154,7 @@ export class CalendarKitSettingTab extends PluginSettingTab {
       })
     );
 
-    containerEl.createEl("h3", { text: s.calendarHeading });
+    new Setting(containerEl).setName(s.calendarHeading).setHeading();
 
     new Setting(containerEl).setName(s.showWeekNumber).addToggle((toggle) =>
       toggle.setValue(settings.showWeekNumber).onChange(async (value) => {
@@ -210,7 +212,7 @@ export class CalendarKitSettingTab extends PluginSettingTab {
 
     for (const type of PERIOD_TYPES) {
       const config = activeSet.periods[type];
-      containerEl.createEl("h3", { text: messages.periodNames[type] });
+      new Setting(containerEl).setName(messages.periodNames[type]).setHeading();
 
       new Setting(containerEl).setName(s.enablePeriod).addToggle((toggle) =>
         toggle.setValue(config.enabled).onChange(async (value) => {
@@ -278,7 +280,7 @@ export class CalendarKitSettingTab extends PluginSettingTab {
         );
     }
 
-    containerEl.createEl("h3", { text: s.annotationsHeading });
+    new Setting(containerEl).setName(s.annotationsHeading).setHeading();
 
     new Setting(containerEl).setName(s.showLunar).addToggle((toggle) =>
       toggle.setValue(settings.showLunar).onChange(async (value) => {
@@ -311,7 +313,7 @@ export class CalendarKitSettingTab extends PluginSettingTab {
         })
       );
 
-    containerEl.createEl("h3", { text: s.importHeading });
+    new Setting(containerEl).setName(s.importHeading).setHeading();
 
     new Setting(containerEl)
       .setDesc(s.importDesc)

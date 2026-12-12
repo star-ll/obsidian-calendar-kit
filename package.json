@@ -1,6 +1,6 @@
 {
   "name": "calendar-kit",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "description": "A calendar and periodic notes plugin for Obsidian with regional calendars.",
   "main": "main.js",
   "scripts": {
@@ -21,7 +21,6 @@
   "license": "MIT",
   "devDependencies": {
     "@types/node": "^22.10.2",
-    "builtin-modules": "^3.3.0",
     "esbuild": "^0.24.0",
     "obsidian": "^1.7.2",
     "typescript": "^5.7.2"

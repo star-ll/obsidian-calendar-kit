@@ -59,10 +59,6 @@ export default class CalendarKitPlugin extends Plugin {
     });
   }
 
-  onunload(): void {
-    this.app.workspace.detachLeavesOfType(VIEW_TYPE_CALENDAR);
-  }
-
   locale(): LocalePack {
     return getLocale(this.settings.locale);
   }
@@ -105,7 +101,7 @@ export default class CalendarKitPlugin extends Plugin {
   async activateView(): Promise<void> {
     const existing = this.app.workspace.getLeavesOfType(VIEW_TYPE_CALENDAR);
     if (existing.length > 0) {
-      this.app.workspace.revealLeaf(existing[0]);
+      await this.app.workspace.revealLeaf(existing[0]);
       return;
     }
 
@@ -113,7 +109,7 @@ export default class CalendarKitPlugin extends Plugin {
     if (!leaf) return;
 
     await leaf.setViewState({ type: VIEW_TYPE_CALENDAR, active: true });
-    this.app.workspace.revealLeaf(leaf);
+    await this.app.workspace.revealLeaf(leaf);
   }
 
   openSetSwitcher(): void {
@@ -384,5 +380,5 @@ function migrateSettings(data: Record<string, unknown> | null): CalendarKitSetti
     ...data,
     sets,
     activeSet,
-  } as CalendarKitSettings;
+  };
 }

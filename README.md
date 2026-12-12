@@ -4,7 +4,7 @@
 
 Calendar Kit is an independent calendar and periodic notes plugin for Obsidian. It treats regional calendars — public holidays, lunar dates, week start — as first-class data instead of an afterthought.
 
-Current status: `0.4.0`, working on Obsidian desktop, not yet published to the community directory.
+Current status: `0.4.1`, submitted for community review.
 
 ## Screenshots
 
@@ -123,7 +123,7 @@ npm run holidays -- 2027  # specific year
 - US federal holidays only; state holidays are out of scope.
 - Timeline complication and CSS-variable compatibility (theme overrides) are planned for a later phase.
 - Mobile is not tested yet.
-- Not published to the community directory yet.
+- Submitted for community review; manual installation is available below until it is approved.
 
 ## Development
 
