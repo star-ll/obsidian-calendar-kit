@@ -1,0 +1,10 @@
+node_modules/
+.npm-cache/
+main.js
+*.map
+tests/out.mjs
+.DS_Store
+release/
+demo/demo.js
+PLAN.md
+*.zip

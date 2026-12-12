@@ -1,0 +1,270 @@
+.calendar-kit {
+  padding: 10px 12px 16px;
+}
+
+.ck-header {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-bottom: 10px;
+}
+
+.ck-title {
+  flex: 1;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 2px 4px;
+  border-radius: 6px;
+}
+
+.ck-title:hover {
+  background: var(--background-modifier-hover);
+}
+
+.ck-nav,
+.ck-today-button {
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  color: var(--text-muted);
+  cursor: pointer;
+  border-radius: 6px;
+  padding: 2px 7px;
+}
+
+.ck-nav {
+  font-size: 18px;
+  line-height: 1;
+}
+
+.ck-today-button {
+  font-size: 11px;
+  background: var(--background-modifier-hover);
+}
+
+.ck-nav:hover,
+.ck-today-button:hover {
+  background: var(--background-modifier-hover);
+  color: var(--text-normal);
+}
+
+.ck-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 2px;
+}
+
+.ck-grid.has-week-numbers {
+  grid-template-columns: 24px repeat(7, minmax(0, 1fr));
+}
+
+.ck-week-head,
+.ck-weekday {
+  font-size: 10px;
+  color: var(--text-faint);
+  text-align: center;
+  padding: 2px 0;
+}
+
+.ck-week-number {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 9px;
+  color: var(--text-faint);
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.ck-week-number:hover {
+  background: var(--background-modifier-hover);
+  color: var(--text-normal);
+}
+
+.ck-cell {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 42px;
+  padding: 3px 3px 2px;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.ck-cell:hover {
+  background: var(--background-modifier-hover);
+}
+
+.ck-cell.is-outside {
+  opacity: 0.35;
+}
+
+.ck-cell.is-today {
+  border-color: var(--interactive-accent);
+}
+
+.ck-day {
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+  color: var(--text-normal);
+}
+
+.ck-info {
+  max-width: 100%;
+  margin-top: 1px;
+  overflow: hidden;
+  font-size: 9px;
+  line-height: 1.2;
+  color: var(--text-muted);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ck-info.is-holiday {
+  color: var(--text-error);
+}
+
+.ck-info.is-workday {
+  color: var(--text-warning);
+}
+
+.ck-info.is-solar-term {
+  color: var(--text-accent);
+}
+
+.ck-dots {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  height: 5px;
+  margin-top: 2px;
+}
+
+.ck-dot {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--text-muted);
+}
+
+.ck-dot.is-open {
+  background: transparent;
+  border: 1px solid var(--text-muted);
+}
+
+.ck-cell.is-past {
+  opacity: 0.45;
+}
+
+.calendar-kit.is-compact .ck-cell {
+  min-height: 34px;
+  padding: 1px 2px;
+}
+
+.calendar-kit.is-compact .ck-info {
+  font-size: 8px;
+}
+
+.ck-import-preview table {
+  width: 100%;
+  margin-top: 8px;
+  border-collapse: collapse;
+}
+
+.ck-import-preview th,
+.ck-import-preview td {
+  padding: 4px 6px;
+  font-size: 12px;
+  text-align: left;
+  border-bottom: 1px solid var(--background-modifier-border);
+}
+
+.ck-import-preview td {
+  color: var(--text-muted);
+  word-break: break-all;
+}
+
+.ck-prompt-input {
+  width: 100%;
+  margin: 8px 0;
+}
+
+.ck-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-bottom: 8px;
+}
+
+.ck-chip {
+  padding: 2px 6px;
+  border: none;
+  border-radius: 5px;
+  background: var(--background-modifier-hover);
+  color: var(--text-muted);
+  font-size: 10px;
+  cursor: pointer;
+}
+
+.ck-chip:hover {
+  color: var(--text-normal);
+}
+
+.ck-year-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(96px, 1fr));
+  gap: 6px;
+}
+
+.ck-year-month {
+  padding: 4px;
+  border-radius: 6px;
+  background: var(--background-secondary);
+}
+
+.ck-year-month-title {
+  margin-bottom: 2px;
+  font-size: 10px;
+  font-weight: 600;
+  text-align: center;
+  cursor: pointer;
+}
+
+.ck-mini-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 1px;
+}
+
+.ck-mini-cell {
+  font-size: 8px;
+  line-height: 1.5;
+  text-align: center;
+  color: var(--text-muted);
+  border-radius: 2px;
+  cursor: pointer;
+}
+
+.ck-mini-cell.is-empty {
+  cursor: default;
+}
+
+.ck-mini-cell.is-holiday {
+  color: var(--text-error);
+}
+
+.ck-mini-cell.is-term {
+  color: var(--text-accent);
+}
+
+.ck-mini-cell.is-festival {
+  color: var(--text-warning);
+}
+
+.ck-mini-cell.is-today {
+  color: var(--background-primary);
+  background: var(--interactive-accent);
+}

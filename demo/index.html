@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<title>Calendar Kit preview</title>
+<link rel="stylesheet" href="../styles.css" />
+<style>
+  :root {
+    --background-primary: #1e1e1e;
+    --background-secondary: #262626;
+    --background-modifier-hover: rgba(255, 255, 255, 0.06);
+    --text-normal: #dadada;
+    --text-muted: #a3a3a3;
+    --text-faint: #6f6f6f;
+    --text-error: #e5534b;
+    --text-warning: #d29922;
+    --text-accent: #7aa2f7;
+    --interactive-accent: #7aa2f7;
+    --background-modifier-border: #333;
+  }
+  html, body { margin: 0; background: #141414; }
+  body {
+    font-family: -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 16px;
+    width: 392px;
+    box-sizing: border-box;
+  }
+  .panel {
+    width: 360px;
+    background: var(--background-primary);
+    border: 1px solid var(--background-modifier-border);
+    border-radius: 10px;
+    overflow: hidden;
+  }
+</style>
+</head>
+<body>
+  <div class="panel"><div id="app"></div></div>
+  <script src="demo.js"></script>
+</body>
+</html>

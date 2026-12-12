@@ -1,0 +1,40 @@
+{
+  "name": "calendar-kit",
+  "version": "0.4.0",
+  "description": "A calendar and periodic notes plugin for Obsidian with regional calendars.",
+  "main": "main.js",
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs production",
+    "test": "node esbuild.config.mjs test && node tests/out.mjs",
+    "holidays": "node scripts/update-holidays.mjs",
+    "demo": "esbuild demo/demo.ts --bundle --format=iife --target=es2018 --outfile=demo/demo.js"
+  },
+  "keywords": [
+    "obsidian",
+    "calendar",
+    "periodic-notes",
+    "lunar",
+    "locale"
+  ],
+  "author": "yujin (https://github.com/star-ll)",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "builtin-modules": "^3.3.0",
+    "esbuild": "^0.24.0",
+    "obsidian": "^1.7.2",
+    "typescript": "^5.7.2"
+  },
+  "dependencies": {
+    "lunar-javascript": "^1.7.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/star-ll/obsidian-calendar-kit.git"
+  },
+  "homepage": "https://github.com/star-ll/obsidian-calendar-kit#readme",
+  "bugs": {
+    "url": "https://github.com/star-ll/obsidian-calendar-kit/issues"
+  }
+}
