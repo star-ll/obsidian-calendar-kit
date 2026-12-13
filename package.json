@@ -1,6 +1,6 @@
 {
   "name": "calendar-kit",
-  "version": "0.4.2",
+  "version": "0.4.3",
   "description": "Calendar, periodic notes, and regional calendars for Obsidian.",
   "main": "main.js",
   "scripts": {

@@ -1,9 +1,9 @@
 {
   "id": "calendar-kit",
   "name": "Calendar Kit",
-  "version": "0.4.2",
+  "version": "0.4.3",
   "minAppVersion": "1.7.2",
-  "description": "Calendar, periodic notes, and regional calendars for Obsidian: daily, weekly, monthly, quarterly and yearly notes, templates, week numbers, Chinese lunar calendar, Chinese holidays, US federal holidays, and QuickAdd.",
+  "description": "A calendar and periodic notes plugin with regional calendars: daily, weekly, monthly, quarterly and yearly notes, templates, week numbers, Chinese lunar calendar, Chinese holidays, US federal holidays, and QuickAdd.",
   "author": "yujin",
   "authorUrl": "https://github.com/star-ll",
   "isDesktopOnly": false
