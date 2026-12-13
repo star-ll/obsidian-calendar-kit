@@ -64,6 +64,10 @@ Year view — 12 months with holidays and solar terms highlighted:
 
 ## Install
 
+From Obsidian: open **Settings → Community plugins → Browse**, search for **Calendar Kit**, then select **Install** and **Enable**.
+
+Manual installation:
+
 1. Download the latest release (`main.js`, `manifest.json`, `styles.css`).
 2. Put them in `<vault>/.obsidian/plugins/calendar-kit/`.
 3. Reload Obsidian, then enable **Calendar Kit** in Settings → Community plugins.
