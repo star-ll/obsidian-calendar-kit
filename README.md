@@ -23,11 +23,11 @@ One regional pack bundles the interface language, week start, public holidays, a
 
 | China · 简体中文 | United States · English |
 |:---:|:---:|
-| <img src="demo/calendar-zh.png" width="360" alt="China calendar with Spring Festival, make-up workdays, lunar dates, and solar terms"> | <img src="demo/calendar-en.png" width="360" alt="US calendar with federal holidays and observed dates"> |
+| ![China calendar with Spring Festival, make-up workdays, lunar dates, and solar terms](demo/calendar-zh.png) | ![US calendar with federal holidays and observed dates](demo/calendar-en.png) |
 
 Year view — 12 months with holidays and solar terms highlighted:
 
-<img src="demo/calendar-year.png" width="560" alt="Year view with 12 months, holidays, and solar terms">
+![Year view with 12 months, holidays, and solar terms](demo/calendar-year.png)
 
 ## Features
 
