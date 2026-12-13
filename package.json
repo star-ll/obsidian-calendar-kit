@@ -1,7 +1,7 @@
 {
   "name": "calendar-kit",
-  "version": "0.4.1",
-  "description": "A calendar and periodic notes plugin for Obsidian with regional calendars.",
+  "version": "0.4.2",
+  "description": "Calendar, periodic notes, and regional calendars for Obsidian.",
   "main": "main.js",
   "scripts": {
     "dev": "node esbuild.config.mjs",
@@ -12,9 +12,14 @@
   },
   "keywords": [
     "obsidian",
+    "obsidian-plugin",
     "calendar",
     "periodic-notes",
-    "lunar",
+    "daily-notes",
+    "weekly-notes",
+    "lunar-calendar",
+    "chinese-calendar",
+    "holidays",
     "locale"
   ],
   "author": "yujin (https://github.com/star-ll)",
